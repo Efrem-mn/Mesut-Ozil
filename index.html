@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ozil</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <i class="fas fa-home"></i>
+      <i class="fas fa-futbol"></i>
+      <i class="fas fa-briefcase"></i>
+      <i class="fas fa-wrench"></i>
+      <i class="fas fa-edit"></i>
+    </nav>
+
+    <div class="container">
+      <aside class="sidebar">
+        <div class="profile-img-container">
+          <img src="img (1).jpg" alt="Amanuel M." />
+        </div>
+        <h1>Mesut Özil </h1>
+        <p class="bio">
+          Mesut Özil is a former German football player known for his playmaking.
+        </p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-dribbble"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section id="projects">
+          <h2 class="section-title">
+            Most
+            <span>Trophies</span>
+          </h2>
+          <div class="project-list">
+            <a href="#" class="project-card">
+              <div class="project-thumb">
+                <img src="img (6).png" alt="Revo Project">
+              </div>
+              <div class="project-info">
+                <h3>World Cup</h3>
+                <p>1 FIFA World Cup With Germany <img src="img (3).png" alt=""></p>
+              </div>
+            </a>
+
+            <a href="#" class="project-card">
+              <div class="project-thumb">
+                <img src="img (1).png" alt="NajmAI Project">
+              </div>
+              <div class="project-info">
+                <h3>FA Cups</h3>
+                <p>4 FA Cups With Arsenal <img src="img (2).png" alt=""></p>
+              </div>
+            </a>
+
+            <a href="#" class="project-card">
+              <div class="project-thumb">
+                <img src="img (5).png" alt="Nashra Project">
+              </div>
+              <div class="project-info">
+                <h3>1 La Liga title</h3>
+                <p>With Real Madrid CF <img src="img (4).png" alt=""></p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section id="signin" style="margin-top: 100px">
+          <h2 class="section-title">
+            SIGN-Up
+            <span>FOR MORE</span>
+          </h2>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="Your@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label>Password</label>
+              <input type="password" placeholder="Enter Password" />
+            </div>
+            
+            <div class="form-group">
+              <label>Confirm-Password</label>
+              <!-- FIXED: Changed invalid type="confirm-password" to type="password" -->
+              <input type="password" placeholder="confirm-Password" />
+            </div>
+            
+            <div class="form-group full-width remember-box">
+              <label class="checkbox">
+                <input type="checkbox" />
+                Remember Me
+              </label>
+
+              <a href="#" class="forgot-password">Forgot Password?</a>
+              <a href="#" class="forgot-password">Have Account / Sign In</a>
+            </div>
+
+            <button type="submit" class="submit-btn">Sign Up</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <section class="second">
+      <div class="wrapper">
+        <div class="showcase">
+          <div class="topbar">
+            <div class="logo">Özil</div>
+
+            <div class="nav">
+              <span>Kits</span>
+              <span class="active">Years</span>
+              <span>Clubs</span>
+              <span>History</span>
+            </div>
+
+            <div class="menu" id="menuBtn">
+              <span id="menuText">Menu</span>
+              <div class="burger" id="burger"></div>
+            </div>
+          </div>
+
+          <div class="huge-text" id="hugeText">Super Footballer</div>
+
+          <div class="left-text">Dribbler</div>
+          <div class="right-text">Scorer</div>
+
+          <div class="slider">
+            <div class="card active">
+              <div class="content">
+                <div class="ellipse"></div>
+                <img class="image" src="ozil (7).png" alt="Audi R8" />
+                <div class="bottom-models">
+                  <span>Numbers: #11</span>
+                  <span>4x FA Cup</span>
+                  <div class="center-dot"></div>
+                  <span>2x FA Community Shield</span>
+                  <span>Right Winger</span>
+                </div>
+                <div class="title">Arsenal (2013–2021)</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="content">
+                <div class="ellipse"></div>
+                <img class="image" src="ozil (2).png" alt="arsenal" />
+                <div class="bottom-models">
+                  <span>Number: #10</span>
+                  <span>1x La Liga (2011/12)</span>
+                  <div class="center-dot"></div>
+                  <span>1x Copa del Rey (2010/11)</span>
+                  <span>1x Supercopa de España (2012)</span>
+                </div>
+                <div class="title">Real Madrid (2010–2013)</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="content">
+                <div class="ellipse"></div>
+                <img class="image" src="ozil (3).png" alt="" />
+                <div class="bottom-models">
+                  <span>Number: #8</span>
+                  <span>1x FIFA World Cup (2014)</span>
+                  <div class="center-dot"></div>
+                  <span>1x UEFA European Under-21 Championship (2009</span>
+                 
+                </div>
+                <div class="title">Germany(2009–2018)</div>
+              </div>
+            </div>
+
+            
+          </div>
+
+          <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+
+          <div class="side-arrows">
+            <button class="arrow" id="upBtn">↑</button>
+            <button class="arrow" id="downBtn">↓</button>
+          </div>
+
+          <div class="buttons">
+            <button class="btn">
+              Explore More
+              <div class="heart"></div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="hero">
+      <div class="card">
+        <nav>
+          <div class="logo">OZIL</div>
+
+          <div class="nav-links">
+            <a href="#">What's New</a>
+            <a href="#">Arsenal</a>
+            <a href="#">Real Madrid</a>
+            <a href="#">Germany</a>
+            <a href="#">Jersey</a>
+          </div>
+
+          <div class="icons">
+            <span>⌕</span>
+            <span>🛒</span>
+          </div>
+        </nav>
+
+
+        <div class="scroll-progress">
+          <div class="scroll-fill"></div>
+        </div>
+
+
+        <div class="content">
+          <div class="left">
+            <div class="subtitle">
+              <div class="subtitle-text">About-Özil</div>
+            </div>
+
+            <div class="title">
+  <div class="title-text">
+    About Özil <br />
+    Upbringing.
+  </div>
+</div>
+
+<div class="desc">
+  <div class="desc-text">
+    Mesut Özil grew up in Gelsenkirchen, Germany, and developed his football
+    skills from a young age. His creativity, and passing ability helped
+    him become one of the most talented player.
+  </div>
+</div>
+
+            
+            <div class="club-logo">
+  <img id="clubLogo" src="ball.png" alt="club logo" />
+</div>
+          </div>
+
+
+          <div class="wrap">
+            <img src="imge (6).png" class="ozil top" />
+
+            <img src="ball.png" class="ozil bottom" />
+          </div>
+        </div>
+
+
+        <div class="buy-box">
+          <button>Buy Jersey</button>
+          <div class="price">$249</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section2">
+      <div class="section2-inner">
+        <div class="section2-text">
+          <h1>
+            FAST<br />
+            MOVER
+          </h1>
+<p>
+  A creative football maestro known for vision, precision passing and effortless
+  control.  inspired fans with elegance,
+  assists and world-class playmaking.
+</p>
+        </div>
+
+        <img src="3d-removebg-preview.png" class="floating" />
+      </div>
+    </section>
+
+
+    <section class="section3">
+      <div class="cards">
+        <div class="mini-card">
+          <h2>Özil<br/> In Arsenal</h2>
+
+          <p>
+  Creative playmaker with exceptional vision, precise passing and calm control.
+  Wearing the legendary number 10 shirt, Özil became one of Arsenal’s most
+  influential midfielders, constantly unlocking defenses with intelligent movement
+  and sharp decision-making in the final third.
+</p>
+
+          <img src="gh (2).png" class="mini" />
+          <button>WATCH MORE</button>
+        </div>
+
+        <div class="mini-card fir">
+          <h2>Özil<br/> In RealMadrid</h2>
+
+         <p>
+   Özil established himself as one of the most 
+  creative attacking midfielders in Europe. Wearing the number 10 shirt,
+   he became the main playmaker behind the forwards, delivering precise assists,
+    quick one-touch passes, and unlocking tight defenses with his exceptional vision and
+     awareness. His link-up play with world-class attackers made him a key figure in Madrid’s 
+     attacking dominance during his time at the club.
+</p>
+
+          <img src="gh (1).png" class="mini" />
+          <button>WATCH MORE</button>
+        </div>
+
+        <div class="mini-card seco">
+          <h2>Özil<br/> In Germany</h2>
+
+          <p>
+Özil became the central creative force in midfield,
+   wearing the number 10 shirt and dictating the tempo of play with calm intelligence
+    and sharp passing. He played a crucial role in major international tournaments, linking
+     midfield and attack with effortless vision, and helping Germany control games through his 
+     creativity and technical brilliance.
+</p>
+
+          <img src="germany.png" class="mini" />
+          <button>WATCH MORE</button>
+        </div>
+      </div>
+    </section>
+
+<section class="ozil">
+  
+  <div class="ozils">
+    <h1>Mesut Özil</h1>
+    <h2>Arsenal, RealMadrid<br>
+      <span>Legend, Dribbler</span>
+    </h2>
+    <p>His dedication deserves recognition.</p>
+    <button>Discover-More</button>
+  </div>
+  <div class="videos">
+    <video autoplay muted loop playsinline class="ozil-video">
+    <source src="ozil (2).mp4" type="video/mp4" />
+  </video>
+  </div>
+</section>
+<section class="video">
+  <video autoplay muted loop playsinline class="ozil-video">
+    <source src="ozil (1).mp4" type="video/mp4" />
+  </video>
+  <p>In His Prime</p>
+</section>
+
+
+    <footer>
+      <div class="footer-wrap">
+        <div class="footer-top">
+          <div class="footer-header">MESUT ÖZIL</div>
+          <div class="footer-cta">
+            PLAY MAKER
+            <span>VISION & PASSION</span>
+          </div>
+        </div>
+
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h4>Career</h4>
+            <span>Real Madrid</span>
+            <span>Arsenal</span>
+            <span>Fenerbahçe</span>
+            <span>Germany</span>
+          </div>
+          <div class="footer-column">
+            <h4>Style</h4>
+            <span>Playmaking</span>
+            <span>Assists</span>
+            <span>Vision</span>
+            <span>Technique</span>
+          </div>
+          <div class="footer-column">
+            <h4>Achievements</h4>
+            <span>World Cup Winner</span>
+            <span>FA Cup Winner</span>
+            <span>La Liga Winner</span>
+            <span>Record Assists</span>
+          </div>
+          <div class="footer-column">
+            <h4>Legacy</h4>
+            <span>Creative Genius</span>
+            <span>Midfield Maestro</span>
+            <span>Global Icon</span>
+            <span>Football Vision</span>
+          </div>
+        </div>
+
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+
+        <div class="footer-copy">
+          <div class="footer-left">Germany • Playmaker Era</div>
+          <div class="footer-center">© 2026 Mesut Özil Inspired Page</div>
+          <div class="footer-right"><a href="#">Career Stats</a></div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      const cards = document.querySelectorAll(".second .card");
+      const hugeText = document.getElementById("hugeText");
+      const progressBar = document.getElementById("progressBar");
+      const upBtn = document.getElementById("upBtn");
+      const downBtn = document.getElementById("downBtn");
+      const secondSection = document.querySelector(".second");
+
+      const bigTexts = [
+        "Super Football",
+        " Speed, Dribbling",
+        "Unique Assistes",
+      ];
+
+      let current = 0;
+      let isAnimating = false;
+
+      function updateSlider(index, direction = 1) {
+        if (isAnimating) return;
+        isAnimating = true;
+
+        cards.forEach((card, i) => {
+          card.classList.remove("active");
+          gsap.set(card, { zIndex: 1 });
+          if (i === index) {
+            gsap.set(card, { zIndex: 5 });
+          }
+        });
+
+        const currentCard = cards[index];
+        currentCard.classList.add("active");
+
+        const car = currentCard.querySelector(".image");
+        const title = currentCard.querySelector(".title");
+        const ellipse = currentCard.querySelector(".ellipse");
+        const models = currentCard.querySelector(".bottom-models");
+
+        if (car) {
+          gsap.fromTo(car,
+            { rotateY: direction > 0 ? 65 : -65, z: -400, opacity: 0, scale: 0.7 },
+            { rotateY: 0, z: 0, opacity: 1, scale: 1, duration: 1.2, ease: "power4.out" }
+          );
+        }
+
+        if (title) {
+          gsap.fromTo(title, { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: "power3.out" });
+        }
+
+        if (ellipse) {
+          gsap.fromTo(ellipse,
+            { scale: 0.7, opacity: 0, rotate: direction > 0 ? 10 : -10 },
+            { scale: 1, opacity: 1, rotate: 0, duration: 1, ease: "power3.out" }
+          );
+        }
+
+        if (models) {
+          gsap.fromTo(models, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 1, delay: 0.2, ease: "power3.out" });
+        }
+
+        if (hugeText) {
+          gsap.to(hugeText, {
+            opacity: 0, y: -30, duration: 0.3,
+            onComplete: () => {
+              hugeText.textContent = bigTexts[index];
+              gsap.fromTo(hugeText, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" });
+            },
+          });
+        }
+
+        if (progressBar) {
+          progressBar.style.height = `${((index + 1) / cards.length) * 100}%`;
+        }
+
+        setTimeout(() => { isAnimating = false; }, 1200);
+      }
+
+      function nextCard() {
+        current = (current + 1) % cards.length;
+        updateSlider(current, 1);
+      }
+
+      function prevCard() {
+        current = (current - 1 + cards.length) % cards.length;
+        updateSlider(current, -1);
+      }
+
+      if(downBtn) downBtn.addEventListener("click", nextCard);
+      if(upBtn) upBtn.addEventListener("click", prevCard);
+
+      document.querySelectorAll(".nav span").forEach((item) => {
+        item.addEventListener("click", () => {
+          document.querySelectorAll(".nav span").forEach((nav) => nav.classList.remove("active"));
+          item.classList.add("active");
+        });
+      });
+
+      let wheelTimeout;
+      window.addEventListener("wheel", (e) => {
+        const bounds = secondSection.getBoundingClientRect();
+        const isHoveringSecond = (bounds.top <= window.innerHeight / 2 && bounds.bottom >= window.innerHeight / 2);
+        
+        if (!isHoveringSecond) return; 
+
+        clearTimeout(wheelTimeout);
+        wheelTimeout = setTimeout(() => {
+          if (isAnimating) return;
+          if (e.deltaY > 0) { nextCard(); } else { prevCard(); }
+        }, 40);
+      }, { passive: true });
+
+      let touchStartY = 0;
+      window.addEventListener("touchstart", (e) => { touchStartY = e.touches[0].clientY; });
+      window.addEventListener("touchend", (e) => {
+        const bounds = secondSection.getBoundingClientRect();
+        if (bounds.top > window.innerHeight || bounds.bottom < 0) return;
+
+        const touchEndY = e.changedTouches[0].clientY;
+        if (touchStartY - touchEndY > 70) nextCard();
+        if (touchEndY - touchStartY > 70) prevCard();
+      });
+
+      gsap.from(".topbar", { y: -80, opacity: 0, duration: 1, ease: "power4.out" });
+      gsap.from(".buttons", { y: 80, opacity: 0, duration: 1, ease: "power4.out" });
+      gsap.from(".left-text, .right-text", { opacity: 0, duration: 1, delay: 0.6 });
+      gsap.from(".progress", { scaleY: 0, transformOrigin: "top", duration: 1, delay: 0.5 });
+    </script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+
+      const titles = [
+        "About Özil <br> Upbringing.",
+        "Özil At <br> Arsenal.",
+        "Real<br> Madrid.",
+        "Özil At <br> Germany.",
+      ];
+
+      const descs = [
+        "Mesut Özil grew up in Gelsenkirchen, Germany, and developed his football skills from a young age. His creativity, and passing ability helpedhim become one of the most talented player.",
+
+        "Mesut Özil joined Arsenal in 2013 and quickly became one of the club’s most creative players.",
+
+        " Mesut Özil joined Real Madrid in 2010 and became one of the best attacking midfielders in Europe. ",
+
+        "Mesut Özil was a key player for Germany and played an important role in their success for many years.",
+      ];
+
+      const subtitles = [
+        "About-Özil",
+        "Arsenal Legend",
+"Creative Playmaker",
+"World Cup Winner",
+
+      ];
+const logos = [
+  "ball.png", 
+  "gh (2).png",
+  "gh (1).png", 
+  "germany.png", 
+];
+      const heroTitle = document.querySelector(".hero .title-text");
+const heroDesc = document.querySelector(".hero .desc-text");
+const heroSubtitle = document.querySelector(".hero .subtitle-text");
+const clubLogo = document.getElementById("clubLogo");
+
+      let heroCurrent = 0;
+
+
+      function changeContent(index) {
+  gsap.to([heroTitle, heroDesc, heroSubtitle], {
+    opacity: 0,
+    y: 40,
+    duration: 0.35,
+
+    onComplete: () => {
+      heroTitle.innerHTML = titles[index];
+      heroDesc.innerHTML = descs[index];
+      heroSubtitle.innerHTML = subtitles[index];
+      clubLogo.src = logos[index];
+
+      gsap.fromTo(
+        [heroTitle, heroDesc, heroSubtitle],
+        {
+          opacity: 0,
+          y: 40,
+        },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.7,
+          stagger: 0.06,
+          ease: "power3.out",
+        }
+      );
+    },
+  });
+}
+
+
+      gsap.to(".scroll-fill", {
+        height: "100%",
+
+        ease: "none",
+
+        scrollTrigger: {
+          trigger: ".hero",
+          start: "top top",
+          end: "bottom top",
+          scrub: true,
+        },
+      });
+
+
+      ScrollTrigger.create({
+        trigger: ".hero",
+        start: "top top",
+        end: "bottom top",
+        scrub: 1,
+
+        onUpdate: (self) => {
+          let progress = self.progress;
+
+          let newSection = 0;
+
+          if (progress < 0.25) {
+            newSection = 0;
+          } else if (progress < 0.5) {
+            newSection = 1;
+          } else if (progress < 0.75) {
+            newSection = 2;
+          } else {
+            newSection = 3;
+          }
+
+          if (newSection !== heroCurrent) {
+  heroCurrent = newSection;
+  changeContent(heroCurrent);
+}
+        },
+      });
+
+
+      ScrollTrigger.create({
+  trigger: ".hero",
+  start: "top top",
+  end: "bottom top",
+  pin: true,
+  pinSpacing: true,
+  scrub: 1,
+});
+
+
+      gsap.from(".top", {
+        x: 400,
+        y: -250,
+        rotate: 40,
+        opacity: 0,
+        duration: 1.7,
+        ease: "power4.out",
+      });
+
+      gsap.to(".top", {
+        y: -20,
+        rotate: -10,
+        x: -80,
+
+        scrollTrigger: {
+          trigger: ".hero",
+          start: "top top",
+          end: "bottom top",
+          scrub: 1.5,
+        },
+      });
+
+
+      gsap.from(".bottom", {
+        x: -300,
+        y: 300,
+        rotate: -40,
+        opacity: 0,
+        duration: 1.8,
+        delay: 0.2,
+        ease: "power4.out",
+      });
+
+      gsap.to(".bottom", {
+        y: -130,
+        rotate: 10,
+        x: 60,
+
+        scrollTrigger: {
+          trigger: ".hero",
+          start: "top top",
+          end: "bottom top",
+          scrub: 1.5,
+        },
+      });
+
+
+      gsap.from(".floating", {
+        opacity: 0,
+        y: 150,
+        scale: 0.7,
+        rotate: 25,
+        duration: 1.5,
+
+        scrollTrigger: {
+          trigger: ".section2",
+          start: "top 70%",
+        },
+      });
+
+      gsap.to(".floating", {
+        y: 10,
+        rotate: -1,
+
+        scrollTrigger: {
+          trigger: ".section2",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1.5,
+        },
+      });
+
+
+      gsap.from(".mini-card", {
+        y: 120,
+        opacity: 0,
+        stagger: 0.2,
+        duration: 1,
+
+        scrollTrigger: {
+          trigger: ".section3",
+          start: "top 75%",
+        },
+      });
+
+      gsap.to(".mini", {
+        rotate: 0,
+        y: -25,
+
+        scrollTrigger: {
+          trigger: ".section3",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1,
+        },
+      });
+    </script>
+  </body>
+</html>
